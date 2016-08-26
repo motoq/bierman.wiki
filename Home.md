@@ -9,4 +9,5 @@ where _A_ is a matrix relating the observations to the solve for parameters and 
 For a critically determined scenario where the number of observations is equal to the number of solve for parameters, the minimum is equal to zero via
 
 **z** = _A_**x**
-**x** = _A_^{-1}**z**
+
+Under these conditions, _A_ is a square matrix and **x** may be solved for through Gauss-Jordan elimination, matrix decomposition,or even inversion of _A_ when nothing else is available in your math library (or you simply don't know any better).
