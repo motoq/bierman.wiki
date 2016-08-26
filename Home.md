@@ -14,5 +14,6 @@ Under these conditions, _A_ is a square matrix and **x** may be solved for throu
 
 The system is typically overdetermined where there are more measurements than solve for parameters.  In this case, the classic least squares best fit is through solving the normal equations
 
-_A_'_A_**x** = _A_'**z**
+(_A_'_A_)**x** = _A_'**z**
 
+With the product (_A_'_A_) a square matrix, decomposition methods or the previously mentioned redneck approach leads to the least squares fit (actual statistics are employed to describe the conditions under which such a fit is considered to be a maximum likelihood and/or a minimum variance estimate).
