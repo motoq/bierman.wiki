@@ -26,4 +26,6 @@ Orthogonal transformations through Householder reflections are used to recursive
   1. Transform _A_ to a square matrix _R_
   2. Perform that transformation such that _R_ can be used to easily solve for **x** (upper triangular form allowing for backwards substitution)
 
+This approach eliminates the need to "square up" the Jacobian _A_, leading to greater numerical stability.  The linear independence of the columns of _A_ dictate the observability of the solve for parameters **x** w.r.t. the observations **z**.  The closer these *vectors* are to being parallel, the worse the observability.  Formation of the normal equations amplifies numerical instability.  The application of Householder transformations to the observation model eliminates the need to square up the Jacobian.
+
 Consult Gerald Bierman's "Factorization Methods for Discrete Sequential Estimation" for a detailed description, or the original work on this method (I believe), Gene Golub's short paper "Numerical Methods for Solving Linear Least Squares Problems"
