@@ -20,4 +20,4 @@ With the product (_A_'_A_) a square matrix, decomposition methods or the previou
 
 A key element to Bierman's book is recognizing the cost function is unaffected by an orthogonal transformation _T_:
 
-||**z** - _A_**x**|| = _T_||**z** - _A_**x**|| = ||_T_**z** - _T__A_**x**||
+||**z** - _A_**x**|| = _T_||**z** - _A_**x**|| = ||_T_**z** - _T_ _A_**x**||
