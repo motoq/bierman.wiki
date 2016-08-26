@@ -6,4 +6,7 @@ where _A_ is a matrix relating the observations to the solve for parameters and 
 
 ||**z** - _A_**x**|| = minimum
 
+For a critically determined scenario where the number of observations is equal to the number of solve for parameters, the minimum is equal to zero via
 
+**z** = _A_**x**
+**x** = _A_^{-1}**z**
