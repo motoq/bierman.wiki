@@ -21,3 +21,7 @@ With the product (_A_'_A_) a square matrix, decomposition methods or the previou
 A key element to Bierman's book is recognizing the cost function is unaffected by an orthogonal transformation _T_:
 
 ||**z** - _A_**x**|| = _T_||**z** - _A_**x**|| = ||_T_**z** - _T_ _A_**x**||
+
+Orthogonal transformations through Householder transformations are used to recursively annihilate portions of _A_ and **z**, allowing the cost function to:
+  1. Transform _A_ to a square matrix _R_
+  2. Perform that transformation such that _R_ can be used to easily solve for **x** (upper triangular form allowing for backwards substitution)
