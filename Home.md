@@ -17,3 +17,7 @@ The system is typically overdetermined where there are more measurements than so
 (_A_'_A_)**x** = _A_'**z**
 
 With the product (_A_'_A_) a square matrix, decomposition methods or the previously mentioned redneck approach leads to the least squares fit (actual statistics are employed to describe the conditions under which such a fit is considered to be a maximum likelihood and/or a minimum variance estimate).
+
+A key element to Bierman's book is recognizing the cost function is unaffected by an orthogonal transformation _T_:
+
+||**z** - _A_**x**|| = _T_||**z** - _A_**x**|| = ||_T_**z** - _T__A_**x**||
