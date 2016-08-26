@@ -18,10 +18,12 @@ The system is typically overdetermined where there are more measurements than so
 
 With the product (_A_'_A_) a square matrix, decomposition methods or the previously mentioned redneck approach leads to the least squares fit (actual statistics are employed to describe the conditions under which such a fit is considered to be a maximum likelihood and/or a minimum variance estimate).
 
-A key element to Bierman's book is recognizing the cost function is unaffected by an orthogonal transformation _T_:
+A key element to Bierman's book is recognizing minimization of the cost function is unaffected by an orthogonal transformation _T_:
 
 ||**z** - _A_**x**|| = _T_||**z** - _A_**x**|| = ||_T_**z** - _T_ _A_**x**||
 
-Orthogonal transformations through Householder transformations are used to recursively annihilate portions of _A_ and **z**, allowing the cost function to:
+Orthogonal transformations through Householder reflections are used to recursively annihilate portions of _A_ and **z**, allowing the cost function to:
   1. Transform _A_ to a square matrix _R_
   2. Perform that transformation such that _R_ can be used to easily solve for **x** (upper triangular form allowing for backwards substitution)
+
+Consult Gerald Bierman's "Factorization Methods for Discrete Sequential Estimation" for a detailed description, or the original work on this method (I believe), Gene Golub's short paper "Numerical Methods for Solving Linear Least Squares Problems"
