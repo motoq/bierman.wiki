@@ -1,3 +1,5 @@
+[Key Concept]
+
 The least squares (LS) method solves for a vector of unknown modeling parameters **x** given a vector of observations **z** assuming the measurement model,
 
 **z** = _A_**x** + **v**
