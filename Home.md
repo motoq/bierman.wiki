@@ -26,8 +26,8 @@ A key element to Bierman's book is recognizing minimization of the cost function
 
 Orthogonal transformations through Householder reflections are used to recursively annihilate portions of A and z, allowing the cost function to:
 
-    Transform A to a square matrix R
-    Perform that transformation such that R can be used to easily solve for x (upper triangular form allowing for backwards substitution)
+  1.  Transform A to a square matrix R
+  2.  Perform that transformation such that R can be used to easily solve for x (upper triangular form allowing for backwards substitution)
 
 This approach eliminates the need to "square up" the Jacobian A, leading to greater numerical stability. The linear independence of the columns of A dictates the observability of the solve for parameters x w.r.t. the observations z. The closer these vectors are to being parallel, the worse the observability. Formation of the normal equations amplifies numerical instability. The application of Householder transformations to the observation model eliminates the need to square up the Jacobian.
 
