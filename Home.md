@@ -4,3 +4,4 @@ This project is written as a supplement to Gerald J. Bierman's "Factorization Me
 
 [[Observation Covariance Normalization]]
 
+[[Nonlinear Observation Models]]
