@@ -38,7 +38,7 @@ when
 
 W = P^-1
 
-Not only is this form essential to information filters and weighted least squares solutions involving decomposition methods, it can increase the stability stability of covariance based filters. 
+Not only is this form essential to information filters and weighted least squares solutions involving decomposition methods, it can increase the stability of covariance based filters. 
 
-Note that for batch estimators employing differential correction to a nonlinear observation model, or for filters computing an update to the a priori estimate, the observation residual (true - computed) is normalized instead of the observation itself.
+Note that for batch estimators employing differential correction to a nonlinear observation models, or for filters computing an update to the a priori estimate, the observation residual (true - computed) is normalized instead of the observation itself.
 
