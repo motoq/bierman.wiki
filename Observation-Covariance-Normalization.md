@@ -1,0 +1,21 @@
+The measurement model
+
+z = Ax + v
+
+often assumes the observation covariance is equal to the identity matrix:
+
+E[vv'] = I
+
+where A is a matrix relating the observations to the solve for parameters and v is a vector of observation errors that are zero mean. The LS best fit is determined by minimizing a cost function such that
+
+||z - Ax|| = minimum
+
+For a critically determined scenario where the number of observations is equal to the number of solve for parameters, the minimum is equal to zero via
+
+z = Ax
+
+Under these conditions, A is a square matrix and x may be solved for through Gauss-Jordan elimination, matrix decomposition,or even inversion of A when nothing else is available in your math library (or you simply don't know any better).
+
+The system is typically overdetermined where there are more measurements than solve for parameters. In this case, the classic least squares best fit is through solving the normal equations
+
+(A'A)x = A'z
