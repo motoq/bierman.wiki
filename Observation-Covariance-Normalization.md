@@ -6,7 +6,7 @@ often assumes the observation covariance is equal to the identity matrix:
 
 E[vv'] = I
 
-This is accomplished by normalizing the observations and y and partials A with the square root of the true observation covariance P
+This is accomplished by normalizing the observations y and partials A with the square root of the true observation covariance P
 
 S = sqrt(P)
 
@@ -21,6 +21,10 @@ A = SA
 where
 
 P = SS'
+
+Note that the observation covariance information is now embedded within the observations vector and partials matrix.  The resulting estimate will then lead to an estimate covariance without the use of a separate weighting matrix.  For example, the batch weighted least squares estimate covariance is
+
+(A'WA)^{-1}
 
 
 
