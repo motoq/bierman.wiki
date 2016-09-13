@@ -6,6 +6,25 @@ often assumes the observation covariance is equal to the identity matrix:
 
 E[vv'] = I
 
+This is accomplished by normalizing the observations and y and partials A with the square root of the true observation covariance P
+
+S = sqrt(P)
+
+such that
+
+y = Sy
+
+and
+
+A = SA
+
+where
+
+P = SS'
+
+
+
+
 where A is a matrix relating the observations to the solve for parameters and v is a vector of observation errors that are zero mean. The LS best fit is determined by minimizing a cost function such that
 
 ||z - Ax|| = minimum
