@@ -22,7 +22,7 @@ and
 
 A = S^-1A
 
-Note the observation covariance information is now embedded within the observations vector and partials matrix.  The resulting estimate will then lead to an estimate covariance without the use of a separate weighting matrix.  For example, the unormalized batch weighted least squares estimate covariance is
+The observation covariance information is now embedded within the observations vector and partials matrix.  The resulting estimate will then lead to an estimate covariance without the use of a separate weighting matrix.  For example, the unormalized batch weighted least squares estimate covariance is
 
 (A'WA)^-1
 
@@ -40,4 +40,5 @@ W = P^-1
 
 Not only is this form essential to forming weighted least squares solutions involving decomposition methods and information filters, it can increase the stability stability of covariance based filters. 
 
+Note that for batch estimators employing differential correction to a nonlinear observation model, or for filters computing an update to the a priori estimate, the observation residual (true - computed) is normalized instead of the observation itself.
 
