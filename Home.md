@@ -2,6 +2,6 @@ This project is written as a supplement to Gerald J. Bierman's "Factorization Me
 
 [[Key Concept]]
 
-[[Observation Covariance Normalization]]
+[[Data Normalization]]
 
 [[Nonlinear Observation Models]]
