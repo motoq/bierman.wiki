@@ -6,4 +6,6 @@ the residual is formed using the (nonlinear) observation model with all paramete
 
 delta = z - f(x)
 
-The concept of an extended Kalman filter has essentially been applied to the algorithms in this book.
+Likewise, when estimating a dynamic state, the model is used for the prediction (state propagation) step and not the (linear) state transition matrix.  In addition, the dynamic model always makes use of the most recently estimated state vector.
+
+The concept of a linearized extended Kalman filter has essentially been applied to the algorithms in this book.  The Kalman filter itself is only employed as part of the the initial two examples.  The rest of the examples focus on decomposition methods.
