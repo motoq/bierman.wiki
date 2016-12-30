@@ -16,7 +16,7 @@ The system is typically overdetermined where there are more measurements than so
 
 (A'A)x = A'z
 
-With the product (A'A) a square matrix, decomposition methods or the previously mentioned redneck approach leads to the least squares fit (actual statistics are employed to describe the conditions under which such a fit is considered to be a maximum likelihood and/or a minimum variance estimate).
+The **information matrix**, (A'A), is a square matrix.  Decomposition methods or the previously mentioned redneck approach leads to the least squares fit (statistics are employed to describe the conditions under which such a fit is considered to be a maximum likelihood and/or a minimum variance estimate).
 
 A key element to Bierman's book is recognizing minimization of the cost function is unaffected by an orthogonal transformation T:
 
@@ -24,9 +24,11 @@ A key element to Bierman's book is recognizing minimization of the cost function
 
 Orthogonal transformations through Householder reflections are used to recursively annihilate portions of A and z, allowing the cost function to:
 
-  1.  Transform A to a square matrix R
+  1.  Transform (compress) A into an upper triangular square matrix R
   2.  Perform that transformation such that R can be used to easily solve for x (upper triangular form allowing for backwards substitution)
 
-This approach eliminates the need to "square up" the Jacobian A, leading to greater numerical stability. The linear independence of the columns of A dictates the observability of the solve for parameters x w.r.t. the observations z. The closer these vectors are to being parallel, the worse the observability. Formation of the normal equations amplifies numerical instability. The application of Householder transformations to the observation model eliminates the need to square up the Jacobian.
+This approach leads to greater numerical stability by eliminating the need to "square up" the Jacobian A. The linear independence of the columns of A dictates the observability of the solve for parameters x w.r.t. the observations z. The closer these vectors are to being parallel, the worse the observability. Formation of the normal equations amplifies numerical instability. The application of Householder transformations to the observation model eliminates the need to square up the Jacobian.
+
+Working directly with the Jacobian A gives way to the name **Square Root Information Filter (SRIF)** because A is the square root of the information matrix (A'A).
 
 Consult Gerald Bierman's "Factorization Methods for Discrete Sequential Estimation" for a detailed description, or the original work on this method (I believe), Gene Golub's short paper "Numerical Methods for Solving Linear Least Squares Problems"
