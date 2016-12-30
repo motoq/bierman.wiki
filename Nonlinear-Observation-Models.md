@@ -8,4 +8,4 @@ delta = z - f(x)
 
 Likewise, when estimating a dynamic state, the model is used for the prediction (state propagation) step and not the (linear) state transition matrix.  In addition, the dynamic model always makes use of the most recently estimated state vector.
 
-The concept of a linearized extended Kalman filter has essentially been applied to the algorithms in this book.  The Kalman filter itself is only employed as part of the the initial two examples.  The rest of the examples focus on decomposition methods.
+The concept of a linearized extended Kalman filter has essentially been applied to the algorithms in this book.  The majority of the examples focus on estimate covariance decomposition and SRIF methods although a stabilized form of the Kalman filter is used for sanity checks and performance comparisons.
