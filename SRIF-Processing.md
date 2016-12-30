@@ -1,0 +1,1 @@
+SRIF processing is traditionally performed through Householder transformations.  **QR** decomposition is also used for SRIF processing in the examples.  Note that QR decomposition may be performed though Householder transformations.  For this project, QR decomposition is performed via **modified Gram-Schmidt (MGS)** process.
